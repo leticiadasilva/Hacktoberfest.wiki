@@ -1,0 +1,12 @@
+## Repositórios  
+ㅤ  
+São os locais onde ficam armazenados os projetos. O Github é como uma geladeira, que possui diversas prateleiras, cada prateleira é de uma pessoa/organização e nela tem várias divisões, como potinhos. Cada potinho é um repositório que guarda um projeto, e uma pessoa pode ter infinitos deles.  
+
+### Deu pra entender? hehe  
+ㅤ  
+<p align="center">
+<img src="https://media.giphy.com/media/13qXR6EwiWUqFa/giphy.gif"></p>  
+
+## Tá, mas o que é esse tal de **_pull request_**?  
+
+Pull request é quando você faz uma contribuição em algum projeto, como forma de melhoria. Há diversas formas de fazer isso, e tudo vai depender do repositório que você está ajudando. Pode ser com código, tradução, indicação de materiais e links... A lista é infinita! :smile:  
