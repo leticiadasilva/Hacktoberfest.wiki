@@ -41,3 +41,4 @@ Okay, agora que você já sabe o que é Hacktoberfest, repositórios e pull requ
 
 - [Curso git](https://github.com/vivianreis/curso-git), por [Viviane Reis](https://github.com/vivianreis);  
 
+-[omo contribuir para um projeto open-source pela primeira vez sem escrever código](https://leportella.com/pt-br/open-source-sem-codigo/), por [Letícia Portella](https://twitter.com/leleportella);  
