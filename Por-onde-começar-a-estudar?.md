@@ -1,6 +1,6 @@
 Okay, agora que você já sabe o que é Hacktoberfest, repositórios e pull requests, que tal entender melhor o que significa _Git, Github, branches, commit, issues e markdown_? Eu escrevi um artigo sobre isso [aqui](), mas vou fazer um compilado de outros materiais também:  
 
-- [Curso de Git e Github para iniciantes](https://www.udemy.com/course/git-e-github-para-iniciantes/), por [Willian Justen](https://twitter.com/Willian_justen);  
+- [Como criar seu primeiro pull request no GitHub](https://www.youtube.com/watch?v=Du04jBWrv4A&feature=youtu.be), por [Claudson Oliveira](https://twitter.com/filhodanuvem);    
 
 - [Git](https://www.instagram.com/p/CBwWVNhjfIt/), por [alternativa.nerd](instagram.com/alternativa.nerd); 
 
@@ -31,6 +31,13 @@ Okay, agora que você já sabe o que é Hacktoberfest, repositórios e pull requ
 
 - [Git: Guia de Estudo](https://github.com/BOSS-BigOpenSourceSister/BigSister/blob/main/docs/conteudos/Git.md), por [Iniciativa BOSS](https://twitter.com/opensourcesis);  
 
+- [Curso de Git e Github para iniciantes](https://www.udemy.com/course/git-e-github-para-iniciantes/), por [Willian Justen](https://twitter.com/Willian_justen);
+
+- [Atalhos do Git](https://dev.to/joaom123/atalhos-no-git-3gjl), por [João Marcus](https://github.com/Joaom123);  
+
 - [Mini-curso de GitHub web para quem não sabe nada de código e quer participar da Hacktoberfest!](https://www.youtube.com/watch?v=dpmfHLEiBDk), por [Aline Bastos](https://twitter.com/AlineBastos);
 
 - [Versionamento com Git e Github](https://versionamento-com-git-e-github.netlify.app/), por [Ana Carolina](https://twitter.com/anaclpss) e [Lucas Marques](https://twitter.com/marks_Lucass);  
+
+- [Curso git](https://github.com/vivianreis/curso-git), por [Viviane Reis](https://github.com/vivianreis);  
+
