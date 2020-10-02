@@ -1,7 +1,5 @@
 Okay, agora que você já sabe o que é Hacktoberfest, repositórios e pull requests, que tal entender melhor o que significa _Git, Github, branches, commit, issues e markdown_? Eu escrevi um artigo sobre isso [aqui](), mas vou fazer um compilado de outros materiais também:  
 
-- [Como criar seu primeiro pull request no GitHub](https://www.youtube.com/watch?v=Du04jBWrv4A&feature=youtu.be), por [Claudson Oliveira](https://twitter.com/filhodanuvem);    
-
 - [Git](https://www.instagram.com/p/CBwWVNhjfIt/), por [alternativa.nerd](instagram.com/alternativa.nerd); 
 
 - [Guia rápido e Comandos básicos para iniciantes](https://dev.to/womakerscode/git-e-github-guia-rapido-e-comandos-basicos-para-iniciantes-4ile), por [Danielle Farias](https://twitter.com/danielle8farias);  
@@ -12,13 +10,6 @@ Okay, agora que você já sabe o que é Hacktoberfest, repositórios e pull requ
 
 - [O que são branches (ramos) no Git?](https://dev.to/womakerscode/tutorial-git-o-que-sao-branches-ramos-no-git-57pn), por [Danielle Farias](https://twitter.com/danielle8farias);  
 
-- [Markdown](https://github.com/leticiadasilva/notas-de-aula/blob/master/markdown/anota%C3%A7oes-markdown.md), por [Letícia Silva](https://twitter.com/dii_lua);  
-
-- [Tutorial Markdown](https://github.com/marciafc/tutorial-markdown), por [Marcia Castagna](https://github.com/marciafc);  
-
-- [Git e Github - Do clone ao pull request](https://blog.da2k.com.br/2015/02/04/git-e-github-do-clone-ao-pull-request/), por [Fernando Daciuk](https://twitter.com/fdaciuk);  
-
-
 - [Introdução ao Git e contribuição colaborativa](https://www.youtube.com/watch?v=hBu6fYH07nQ&list=PLFFHHqnY3q2FReM-gw2o8qlManD709ko6), por [Iniciativa BOSS](https://twitter.com/opensourcesis);   
 
 - [O que é Open Source e por que contribuir?](https://www.youtube.com/watch?v=jGHzJU1_RJ8&list=PLFFHHqnY3q2FReM-gw2o8qlManD709ko6&index=4), por [Iniciativa BOSS](https://twitter.com/opensourcesis);  
@@ -27,11 +18,21 @@ Okay, agora que você já sabe o que é Hacktoberfest, repositórios e pull requ
 
 - [Contribuindo pra um projeto open source na prática](https://www.youtube.com/watch?v=UdDaeMCC0Jw&t=5s), por [Iniciativa BOSS](https://twitter.com/opensourcesis);  
 
-- [Git e GitFlow: Guia de Estudo](https://github.com/BOSS-BigOpenSourceSister/BigSister/blob/main/docs/conteudos/Gitflow.md), por [Iniciativa BOSS](https://twitter.com/opensourcesis);  
-
 - [Git: Guia de Estudo](https://github.com/BOSS-BigOpenSourceSister/BigSister/blob/main/docs/conteudos/Git.md), por [Iniciativa BOSS](https://twitter.com/opensourcesis);  
 
-- [Curso de Git e Github para iniciantes](https://www.udemy.com/course/git-e-github-para-iniciantes/), por [Willian Justen](https://twitter.com/Willian_justen);
+- [Git e GitFlow: Guia de Estudo](https://github.com/BOSS-BigOpenSourceSister/BigSister/blob/main/docs/conteudos/Gitflow.md), por [Iniciativa BOSS](https://twitter.com/opensourcesis);  
+
+- [Como contribuir para um projeto open-source pela primeira vez sem escrever código](https://leportella.com/pt-br/open-source-sem-codigo/), por [Letícia Portella](https://twitter.com/leleportella); 
+
+- [Curso de Git e Github para iniciantes](https://www.udemy.com/course/git-e-github-para-iniciantes/), por [Willian Justen](https://twitter.com/Willian_justen);    
+
+- [Markdown](https://github.com/leticiadasilva/notas-de-aula/blob/master/markdown/anota%C3%A7oes-markdown.md), por [Letícia Silva](https://twitter.com/dii_lua);  
+
+- [Tutorial Markdown](https://github.com/marciafc/tutorial-markdown), por [Marcia Castagna](https://github.com/marciafc);  
+
+- [Como criar seu primeiro pull request no GitHub](https://www.youtube.com/watch?v=Du04jBWrv4A&feature=youtu.be), por [Claudson Oliveira](https://twitter.com/filhodanuvem);  
+
+- [Git e Github - Do clone ao pull request](https://blog.da2k.com.br/2015/02/04/git-e-github-do-clone-ao-pull-request/), por [Fernando Daciuk](https://twitter.com/fdaciuk);  
 
 - [Atalhos do Git](https://dev.to/joaom123/atalhos-no-git-3gjl), por [João Marcus](https://github.com/Joaom123);  
 
@@ -41,4 +42,3 @@ Okay, agora que você já sabe o que é Hacktoberfest, repositórios e pull requ
 
 - [Curso git](https://github.com/vivianreis/curso-git), por [Viviane Reis](https://github.com/vivianreis);  
 
-- [Como contribuir para um projeto open-source pela primeira vez sem escrever código](https://leportella.com/pt-br/open-source-sem-codigo/), por [Letícia Portella](https://twitter.com/leleportella);  
