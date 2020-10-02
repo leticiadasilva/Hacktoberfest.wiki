@@ -23,6 +23,8 @@ A ideia aqui é encorajar que todas as pessoas se sintam a vontade a fazerem con
 
 * Criar uma conta no Github acessando [aqui](https://github.com/join);  
 
+* Entrar no site da [Hacktoberfest](https://hacktoberfest.digitalocean.com/) e vincular seu perfil do Github ao site, para suas contribuições começarem a contar;
+
 * Instalar o Git na sua máquina;   
 
 * Escolha quais projetos você deseja contribuir - fiz uma lista de alguns deles [aqui]()!  
