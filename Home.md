@@ -1,6 +1,6 @@
 # Boas vindas a Wiki do Hacktoberfest 2020! :heart: 
 
-> Aqui você encontrará conteúdo, informações, materiais de estudo e repositórios sobre o #hacktoberfest :fireworks: 
+> Bora entender o que é e como participar :boom: 
 
 ## Sumário
 
