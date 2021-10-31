@@ -11,3 +11,5 @@
 3. [Por onde começar a estudar?](https://github.com/leticiadasilva/Hacktoberfest/wiki/3.-Por-onde-come%C3%A7ar-a-estudar%3F)  
 
 4. [Projetos para contribuir: chegou a hora dos PR's!](https://github.com/leticiadasilva/Hacktoberfest/wiki/4.-Projetos-para-contribuir:-chegou-a-hora-dos-PR's!)
+
+5. [Contribuindo sem código](https://github.com/leticiadasilva/Hacktoberfest/wiki/Contribuindo-sem-c%C3%B3digo)
