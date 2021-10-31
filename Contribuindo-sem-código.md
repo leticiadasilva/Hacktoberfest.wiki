@@ -1,4 +1,4 @@
-Em 2021, eu participei da **Feministalk**, evento da comunidade [Feministech]() especial de _Hacktoberfest_, onde palestrei sobre **"Desbravando fronteiras: contribuindo além do código na festa do open source"**.
+Em 2021, eu participei da **Feministalk**, evento da comunidade [Feministech](https://feministech.github.io/) especial de _Hacktoberfest_, onde palestrei sobre **"Desbravando fronteiras: contribuindo além do código na festa do open source"**.
 
 Você pode conferir o resumo da palestra abaixo:  
 
